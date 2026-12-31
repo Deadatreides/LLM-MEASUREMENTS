@@ -1,7 +1,7 @@
-# Measurements from a year of local LLM work
+# Measurements from local LLM work
 
 A working lab notebook, published as-is: **232 reports and 548 harness scripts**
-from ~70 experiments run on one desktop machine over a year.
+from ~70 experiments run on one desktop machine since spring 2026.
 
 Most of what is here is **negative results**. That is not an apology — it is the
 reason to publish. Hypotheses that died under measurement are the expensive part
